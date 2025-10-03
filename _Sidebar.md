@@ -1,3 +1,0 @@
-# Functions
-
-# Code Introduction
